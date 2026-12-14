@@ -1,0 +1,29 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #381F2C;
+    color: #F4E7CD;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+    padding: 20px;
+}
+
+nav h1 {
+    width: 100%;
+    font-size: 32px;
+    margin: 0;
+}
+
+nav p {
+    font-size: 16px;
+    margin: 0;
+}
